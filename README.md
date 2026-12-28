@@ -169,6 +169,22 @@ I chose the hunt, set the rules, tracked down papers and made the decisions. Cla
 
 None of this would have been possible without the Matbench team, who published their data, their scripts and every submission's predictions.
 
+## Citation
+
+If you use this note or the lists, please cite:
+
+```bibtex
+@misc{benmahane2026matbench,
+  author = {Benmahane, Yahya},
+  title  = {Issues in three {Matbench} v0.1 datasets},
+  year   = {2026},
+  url    = {https://github.com/yahya-ben/matbench-v0.1-data-issues},
+  note   = {Version 1.0. Technical note, not peer reviewed}
+}
+```
+
+If you use the datasets themselves, please also cite the [Matbench paper](https://doi.org/10.1038/s41524-020-00406-3).
+
 ## Licence
 
 Text and lists: [CC BY 4.0](LICENSE), Yahya Benmahane. `check.py`: [MIT](LICENSE-MIT). The picture in `figures/` is an excerpt from the 1973 table by Strehlow and Cook, shown as evidence. It is not covered by these licences.
