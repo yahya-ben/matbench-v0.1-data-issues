@@ -108,7 +108,7 @@ Four more entries are likely wrong but less certain: SiSb, ZrC, NiTe and TaN.
 
 ## 5. Automatminer's stored predictions
 
-Two things in the stored [results file](https://github.com/materialsproject/matbench/tree/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020) look wrong. We do not know exactly what happened, and we could not restore an order.
+Several things in the stored [results file](https://github.com/materialsproject/matbench/tree/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020) look wrong. We do not know exactly what happened, and we could not restore an order.
 
 **The compounds.** Models usually agree on which compounds stand out. So among compounds with the same answer, the predictions of different models rise and fall together. We compared each submission with the average of the others (1 is full agreement, 0 is none):
 
@@ -124,12 +124,16 @@ Two things in the stored [results file](https://github.com/materialsproject/matb
 
 Automatminer's average error is normal (0.42 eV, random forest 0.45 eV). So it looks as if predictions were exchanged among compounds with the same answer, which would not change the total error. In four other tasks with many equal answers (`matbench_log_gvrh`, `matbench_log_kvrh`, `matbench_perovskites` and `matbench_phonons`), Automatminer agrees with the others as expected (0.62 to 0.83). Those tasks give the models a crystal structure. The three affected ones give only a formula. So does `matbench_steels`, which has too few equal answers to test.
 
-**The models.** The file also names the model behind each fold. Some names do not fit the predictions:
+**The models.** The file also names the model behind each fold. Two things do not fit:
 
 - Two band-gap folds name a forest, which averages training answers. No answer is negative, so a forest cannot predict a negative gap. Yet 59 predictions in these folds are negative. Two of them belong to compounds with a unique answer (MnF2 and Ni2Te3O8), so an exchange among equal answers cannot explain them.
-- Six folds hold only single-precision numbers, with at most 9 digits (two each in `matbench_log_gvrh`, `matbench_perovskites` and `matbench_phonons`). The models named there, [forests](https://github.com/scikit-learn/scikit-learn/blob/0.22.2/sklearn/ensemble/_forest.py#L775) and [gradient boosting](https://github.com/scikit-learn/scikit-learn/blob/0.22.2/sklearn/ensemble/_gb.py#L1650) from scikit-learn, return double precision. [XGBoost](https://github.com/dmlc/xgboost/blob/v1.1.1/python-package/xgboost/core.py#L1581) returns single precision, but the one fold that names it (in `matbench_mp_e_form`) holds double precision.
+- One fold in `matbench_mp_e_form` names XGBoost. The [description](https://github.com/materialsproject/matbench/blob/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020/info.json) says that all data came from Automatminer 1.0.3.20200727 with the "same config (express, default)". That configuration does not offer XGBoost, which was [switched off](https://github.com/hackingmaterials/automatminer/commit/15d10e36599d07eca2e7cf40d148501a839875e7) in November 2019. Undoing that change is not enough either, because the old options did not include the recorded `min_child_weight` of 14.
 
-**A possible cause.** Part of the file comes from another version, or other settings, than stated. It is [labelled](https://github.com/materialsproject/matbench/blob/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020/info.json) Automatminer 1.0.3.20200727 with default settings. These cannot pick XGBoost, which was [switched off](https://github.com/hackingmaterials/automatminer/commit/15d10e36599d07eca2e7cf40d148501a839875e7) in November 2019. The [notebook](https://github.com/materialsproject/matbench/blob/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020/notebook.ipynb) next to the file would also have stored the models under other names (`best_pipeine` and `features` instead of `best_pipeline` and `features_reduced`). So the file was probably put together from earlier runs. Compounds and models could have been mixed up in that step, but that is a guess.
+**The settings.** The [notebook](https://github.com/materialsproject/matbench/blob/102cff4f2765abf6222348b98e65f65957b6e77e/benchmarks/matbench_v0.1_automatminer_expressv2020/notebook.ipynb) next to the file runs the "express" preset, which [searches](https://github.com/hackingmaterials/automatminer/blob/v1.0.3.20200727/automatminer/presets.py#L74-L78) for 60 minutes with a population of 20. It then writes other settings into the file by hand: 1,440 minutes and a population of 200. Its text also speaks of 24 hours per task, so the original runs may have used these longer settings.
+
+**The number format.** Six folds (two each in `matbench_log_gvrh`, `matbench_perovskites` and `matbench_phonons`) hold all their 12,472 predictions in the short form of single-precision numbers. The scikit-learn models named there normally return double precision. This may be harmless, because a conversion while saving the numbers would look the same.
+
+**The cause is open.** A customized search, or a notebook that differs from the original run, could explain the settings and the XGBoost model. We found nothing that links them to the order of the compounds.
 
 The file holds the same predictions and models as the first upload in April 2021. We cannot tell whether the stored scores are those of the original models.
 
@@ -159,9 +163,9 @@ The 21 removed compounds cannot be tested, because no predictions exist for them
 
 ## Credits
 
-This was a fun project, coordinated by a human, and mainly done by two amazing colleagues: Codex and Claude.
+This was a fun project, coordinated by a human, and mainly done by two amazing (AI) colleagues: Codex and Claude.
 
-Yahya Benmahane chose the hunt, set the rules, tracked down papers and made the decisions. Claude (Opus 5.6) led the investigation and wrote the note. OpenAI Codex (GPT-6 in the final review) checked the data and the code independently, found the rounding problem, identified the likely source behind GaTe, tested other explanations and corrected several overstatements.
+I chose the hunt, set the rules, tracked down papers and made the decisions. Claude (Opus 5.6) led the investigation and wrote the note. OpenAI Codex (GPT-6.3 Astra in the final review) checked the data and the code independently, found the rounding problem, identified the likely source behind GaTe, tested other explanations and corrected several overstatements.
 
 None of this would have been possible without the Matbench team, who published their data, their scripts and every submission's predictions.
 

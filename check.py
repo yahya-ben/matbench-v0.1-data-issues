@@ -95,8 +95,8 @@ def fetch(name, url, sha256):
     return json.loads(gzip.decompress(data) if path.endswith(".gz") else data)
 
 
-def submission(name):
-    return fetch(name, RESULTS.format(name), SUBMISSIONS[name])["tasks"]
+def submission(name, part="tasks"):
+    return fetch(name, RESULTS.format(name), SUBMISSIONS[name])[part]
 
 
 def dataset(name):
@@ -420,16 +420,21 @@ def check_automatminer(now, gaps, metals, glass):
     formulas = [f for f, _ in dataset("matbench_expt_gap")]
     expect("of these, compounds with a unique answer", [(formulas[i], y[i], round(preds[AMM][i], 2)) for i in negative if y.count(y[i]) == 1], [("MnF2", 9.9, -2.85), ("Ni2Te3O8", 3.84, -0.75)])
 
-    share = {}
+    share, size = {}, {}
     for key, f in folds.items():
         values = [p for p in f["data"].values() if isinstance(p, float) and p % 1]
         if values:
-            share[key] = mean([single_precision(p) for p in values])
+            share[key], size[key] = mean([single_precision(p) for p in values]), len(f["data"])
     expect("folds with only single-precision numbers, and the model each names", [(task, k, named[task, k]) for (task, k), s in share.items() if s == 1],
            [("matbench_log_gvrh", 0, "gradientboostingregressor"), ("matbench_log_gvrh", 4, "extratreesregressor"), ("matbench_perovskites", 0, "randomforestregressor"),
             ("matbench_perovskites", 3, "gradientboostingregressor"), ("matbench_phonons", 2, "extratreesregressor"), ("matbench_phonons", 4, "extratreesregressor")])
+    expect("predictions in these folds", sum(size[key] for key, s in share.items() if s == 1), 12472)
     expect("largest share of such numbers in any other fold", round(max(s for s in share.values() if s < 1), 2), 0.3)
     expect("folds that name XGBoost, and their share of such numbers", [(*key, s) for key, s in share.items() if "xgb" in named[key]], [("matbench_mp_e_form", 4, 0)])
+    xgboost = [f["parameters"]["best_pipeline"][-1] for key, f in folds.items() if "xgb" in named[key]]
+    expect("min_child_weight of the XGBoost model", [int(re.search(r"min_child_weight=(\d+)", m)[1]) for m in xgboost], [14])
+    settings = submission(AMM, "user_metadata")["learner_kwargs"]
+    expect("search time in minutes and population size written into the file", (settings["max_time_mins"], settings["population_size"]), (1440, 200))
     expect("names under which the models are stored, in all 65 folds", (len(folds), {tuple(f["parameters"]) for f in folds.values()}), (65, {("best_pipeline", "features_reduced")}))
 
 
