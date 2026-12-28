@@ -1,0 +1,67 @@
+glass_id,alloy,matbench_label,reports_glass,reports_not_glass,same_formula_and_method,same_and_fully_crystalline,source_rows
+mb-glass-0053,Al13V3Cu4,glass,1,1,yes,no,1003 Al65Cu20V15 AM meltspin; 1014 Al65Cu20V15 AC meltspin
+mb-glass-0103,Al21(FeNi)2,glass,1,1,no,no,1191 Al84Fe8Ni8 CR meltspin; 6863 Al84Fe8Ni8 AM sputtering
+mb-glass-0188,Al43FeCo6,glass,1,1,yes,yes,539 Al86Co12Fe2 AM meltspin; 576 Al86Co12Fe2 CR meltspin
+mb-glass-0189,Al43FeNi6,glass,1,2,yes,no,1062 Al86Fe2Ni12 AC meltspin; 1102 Al86Fe2Ni12 AM meltspin; 1125 Al86Fe2Ni12 AC meltspin
+mb-glass-0371,Al86Fe3Ni11,glass,1,1,yes,no,1103 Al86Fe3Ni11 AM meltspin; 1126 Al86Fe3Ni11 AC meltspin
+mb-glass-0389,Al87FeNi12,glass,2,1,yes,no,1056 Al87Fe1Ni12 AM meltspin; 1065 Al87Fe1Ni12 AC meltspin; 1105 Al87Fe1Ni12 AM meltspin
+mb-glass-0401,Al88FeNi11,glass,1,2,yes,no,1069 Al88Fe1Ni11 AC meltspin; 1111 Al88Fe1Ni11 AM meltspin; 1132 Al88Fe1Ni11 AC meltspin
+mb-glass-0496,Ca2Al17Fe,glass,1,1,yes,no,271 Al85Ca10Fe5 AM meltspin; 275 Al85Ca10Fe5 AC meltspin
+mb-glass-0546,CaAl9,glass,6,2,yes,no,263 Al90Ca10Co0 AM meltspin; 267 Al90Ca10Cu0 AM meltspin; 273 Al90Ca10Fe0 AM meltspin; 277 Al90Ca10Fe0 AC meltspin; 290 Al90Ca10Mg0 AM meltspin; 298 Al90Ca10Ni0 AM meltspin; 301 Al90Ca10Ni0 AC meltspin; 312 Al90Ca10Zn0 AM meltspin
+mb-glass-0570,Ce11Al89,glass,1,8,yes,no,329 Al89Ce11Co0 AC meltspin; 348 Al89Ce11Cr0 AC meltspin; 376 Al89Ce11Cu0 AC meltspin; 421 Al89Ce11Fe0 AC meltspin; 442 Al89Ce11Mn0 AC meltspin; 463 Al89Ce11Nb0 AC meltspin; 484 Al89Ce11Ni0 AM meltspin; 492 Al89Ce11Ni0 AC meltspin; 532 Al89Ce11V0 AC meltspin
+mb-glass-0572,Ce13Al87,glass,1,8,yes,yes,335 Al87Ce13Co0 CR meltspin; 353 Al87Ce13Cr0 CR meltspin; 393 Al87Ce13Cu0 CR meltspin; 425 Al87Ce13Fe0 CR meltspin; 445 Al87Ce13Mn0 CR meltspin; 467 Al87Ce13Nb0 CR meltspin; 481 Al87Ce13Ni0 AM meltspin; 494 Al87Ce13Ni0 CR meltspin; 536 Al87Ce13V0 CR meltspin
+mb-glass-0632,Ce3Al22,glass,2,8,yes,yes,328 Al88Ce12Co0 AC meltspin; 346 Al88Ce12Cr0 AM meltspin; 375 Al88Ce12Cu0 AC meltspin; 420 Al88Ce12Fe0 AC meltspin; 440 Al88Ce12Mn0 AC meltspin; 462 Al88Ce12Nb0 AC meltspin; 483 Al88Ce12Ni0 AM meltspin; 491 Al88Ce12Ni0 AC meltspin; 517 Al88Ce12Ni0 CR meltspin; 530 Al88Ce12V0 AC meltspin
+mb-glass-0647,Ce3Cu42Ag5,glass,1,1,yes,yes,7 Ag10Ce6Cu84 AM meltspin; 46 Ag10Ce6Cu84 CR meltspin
+mb-glass-0945,Co33B17,glass,1,1,no,no,2381 B34C0Co66 CR meltspin; 2791 B34Co66Ni0 AM meltspin
+mb-glass-0956,Co35W8C7,glass,1,1,yes,no,4372 C14Co70W16 AC meltspin; 4387 C14Co70W16 AM meltspin
+mb-glass-0970,Co3B,glass,2,1,no,no,2551 B25Co75Cr0 AM meltspin; 2768 B25Co75Mn0 AM meltspin; 2816 B25Co75Si0 AC meltspin
+mb-glass-0982,Co4B,glass,9,1,no,no,2537 B20Co80Cr0 AM meltspin; 2547 B20Co80Cr0 AM meltspin; 2549 B20Co80Cr0 AM meltspin; 2565 B20Co80Fe0 AM meltspin; 2574 B20Co80Fe0 AM meltspin; 2634 B20Co80Mn0 AM meltspin; 2680 B20Co80Mn0 AM meltspin; 2766 B20Co80Mn0 AM meltspin; 2815 B20Co80Si0 AC meltspin; 2849 B20Co80Ti0 AM meltspin
+mb-glass-1002,Co67.5Si22.5C10,glass,1,1,yes,no,4342 C10Co67.5Si22.5 AM meltspin; 4347 C10Co67.5Si22.5 AC meltspin
+mb-glass-1013,Co72.5W15C12.5,glass,1,1,yes,no,4386 C12.5Co72.5W15 AM meltspin; 4392 C12.5Co72.5W15 AC meltspin
+mb-glass-1028,Co7B3,glass,3,2,no,no,142 Al0B30Co70 AM meltspin; 2379 B30C0Co70 CR meltspin; 2552 B30Co70Cr0 AM meltspin; 2769 B30Co70Mn0 AM meltspin; 2817 B30Co70Si0 AC meltspin
+mb-glass-1515,Fe21SiB3,glass,1,1,yes,no,3607 B12Fe84Si4 AC meltspin; 3754 B12Fe84Si4 AM meltspin
+mb-glass-1647,Fe40B9P,glass,1,1,yes,yes,3564 B18Fe80P2 CR meltspin; 3578 B18Fe80P2 AM meltspin
+mb-glass-1666,Fe41B9,glass,5,1,no,no,189 Al0B18Fe82 AM meltspin; 3025 B18Cu0Fe82 AM meltspin; 3323 B18Fe82Nd0 AM meltspin; 3565 B18Fe82P0 CR meltspin; 3599 B18Fe82Si0 AM meltspin; 3768 B18Fe82Si0 AM meltspin
+mb-glass-1834,Fe75Si17.5B7.5,glass,1,1,yes,yes,3692 B7.5Fe75Si17.5 CR meltspin; 3704 B7.5Fe75Si17.5 AM meltspin
+mb-glass-1907,Fe79B21,glass,1,1,no,no,3569 B21Fe79P0 CR meltspin; 7007 B21F0Fe79 AM sputtering
+mb-glass-1977,Fe81B19,glass,19,1,no,no,2423 B19C0Fe81 AM meltspin; 2601 B19Co0Fe81 AM meltspin; 2603 B19Co0Fe81 AM meltspin; 2985 B19Cr0Fe81 AM meltspin; 2998 B19Cr0Fe81 AM meltspin; 3074 B19Cu0Fe81 AM meltspin; 3127 B19Fe81Ge0 AM meltspin; 3192 B19Fe81Mn0 AM meltspin; 3195 B19Fe81Mn0 AM meltspin; 3467 B19Fe81Ni0 AM meltspin; 3496 B19Fe81Ni0 AM meltspin; 3568 B19Fe81P0 CR meltspin; 3581 B19Fe81Pd0 AM meltspin; 3702 B19Fe81Si0 AM meltspin; 3773 B19Fe81Sn0 AM meltspin; 3782 B19Fe81Ti0 AM meltspin; 3784 B19Fe81Ti0 AM meltspin; 3809 B19Fe81V0 AM meltspin; 3811 B19Fe81V0 AM meltspin; 7004 B19F0Fe81 AM sputtering
+mb-glass-2492,La2Mg7Ni,glass,1,1,yes,yes,5973 La20Mg70Ni10 AM meltspin; 6015 La20Mg70Ni10 CR meltspin
+mb-glass-2578,La4Ni,glass,1,2,yes,yes,1405 Al0La80Ni20 CR meltspin; 1539 Al0La80Ni20 CR meltspin; 1565 Al0La80Ni20 AM meltspin
+mb-glass-2883,Mg9Ni,glass,3,1,no,no,4695 Ce0Mg90Ni10 AM meltspin; 5951 La0Mg90Ni10 AM meltspin; 5978 La0Mg90Ni10 AM meltspin; 6137 Mg90Nd0Ni10 AC meltspin
+mb-glass-3145,MnAl44Ni5,glass,1,2,yes,no,1725 Al88Mn2Ni10 AM meltspin; 1743 Al88Mn2Ni10 AC meltspin; 1744 Al88Mn2Ni10 AC meltspin
+mb-glass-3493,Nd7Al43,glass,1,1,yes,no,1850 Al86Nd14Ni0 AM meltspin; 1903 Al86Nd14Ni0 AC meltspin
+mb-glass-3603,Ni18B7,glass,1,1,no,no,2443 B28C0Ni72 AM meltspin; 4116 B28Ni72Si0 CR meltspin
+mb-glass-3646,Ni29B21,glass,2,1,yes,yes,218 Al0B42Ni58 AM meltspin; 2463 B42C0Ni58 AM meltspin; 2520 B42C0Ni58 CR meltspin
+mb-glass-3708,Ni41B9,glass,1,1,no,no,213 Al0B18Ni82 AM meltspin; 2506 B18C0Ni82 CR meltspin
+mb-glass-3750,Ni7B3,glass,1,1,no,no,214 Al0B30Ni70 AM meltspin; 4118 B30Ni70Si0 CR meltspin
+mb-glass-3857,Si17.5Ni67.5C15,glass,1,1,yes,yes,4575 C15Ni67.5Si17.5 AM meltspin; 4596 C15Ni67.5Si17.5 CR meltspin
+mb-glass-3881,Si20Ni67.5C12.5,glass,1,1,yes,yes,4574 C12.5Ni67.5Si20 AM meltspin; 4595 C12.5Ni67.5Si20 CR meltspin
+mb-glass-3907,Si3Ni13B4,glass,1,1,yes,yes,4108 B20Ni65Si15 CR meltspin; 4151 B20Ni65Si15 AM meltspin
+mb-glass-3920,Si3Ni69B28,glass,1,1,yes,no,4068 B28Ni69Si3 AM meltspin; 4096 B28Ni69Si3 AC meltspin
+mb-glass-3924,Si4(Ni6B)3,glass,1,1,yes,no,4055 B12Ni72Si16 AM meltspin; 4091 B12Ni72Si16 AC meltspin
+mb-glass-3935,Si5(Ni13B2)3,glass,5,1,yes,yes,4069 B12Ni78Si10 CR meltspin; 4073 B12Ni78Si10 AM meltspin; 4075 B12Ni78Si10 AM meltspin; 4120 B12Ni78Si10 AM meltspin; 4122 B12Ni78Si10 AM meltspin; 4157 B12Ni78Si10 AM meltspin
+mb-glass-3952,Si8(Ni5B)7,glass,1,1,yes,no,4057 B14Ni70Si16 AM meltspin; 4092 B14Ni70Si16 AC meltspin
+mb-glass-3983,SiNi19B5,glass,1,1,yes,yes,4072 B20Ni76Si4 CR meltspin; 4084 B20Ni76Si4 AM meltspin
+mb-glass-3987,SiNi8B,glass,3,1,yes,yes,4101 B10Ni80Si10 CR meltspin; 4123 B10Ni80Si10 AM meltspin; 4146 B10Ni80Si10 AM meltspin; 4148 B10Ni80Si10 AM meltspin
+mb-glass-4138,Ti11Ni9,glass,1,1,no,no,5436 Cu0Ni45Ti55 AM meltspin; 6559 Ni45Si0Ti55 CR meltspin
+mb-glass-4165,Ti13Cu7,glass,2,1,no,no,904 Al0Cu35Ti65 AM meltspin; 5448 Cu35Ni0Ti65 AM meltspin; 5658 Cu35Ti65Zr0 CR meltspin
+mb-glass-4220,Ti17Si3,glass,7,2,no,no,4239 Be0Si15Ti85 AC meltspin; 6274 Nb0Si15Ti85 AM meltspin; 6336 Nb0Si15Ti85 AM meltspin; 6342 Nb0Si15Ti85 AM meltspin; 6545 Ni0Si15Ti85 CR meltspin; 6649 Si15Ta0Ti85 AM meltspin; 6665 Si15Ti85V0 AM meltspin; 6681 Si15Ti85V0 AM meltspin; 6699 Si15Ti85Zr0 AM meltspin
+mb-glass-4281,Ti2Ni3,glass,2,2,no,no,5462 Cu0Ni60Ti40 AC meltspin; 6544 Ni60Si0Ti40 AC meltspin; 6578 Ni60Ti40Zr0 AM meltspin; 6594 Ni60Ti40Zr0 AM meltspin
+mb-glass-4446,Ti7Nb10Si3,glass,1,1,yes,yes,6294 Nb50Si15Ti35 CR meltspin; 6310 Nb50Si15Ti35 AM meltspin
+mb-glass-4457,Ti8(Nb3Si)3,glass,1,1,yes,yes,6293 Nb45Si15Ti40 CR meltspin; 6309 Nb45Si15Ti40 AM meltspin
+mb-glass-4517,TiCu3,glass,2,1,no,no,911 Al0Cu75Ti25 AM meltspin; 5459 Cu75Ni0Ti25 AM meltspin; 5660 Cu75Ti25Zr0 CR meltspin
+mb-glass-4601,Y2Al23,glass,1,2,yes,yes,2010 Al92Ni0Y8 AM meltspin; 2016 Al92Ni0Y8 CR meltspin; 2039 Al92Ni0Y8 CR meltspin
+mb-glass-4690,Y7Al43,glass,1,2,yes,yes,2000 Al86Ni0Y14 AM meltspin; 2014 Al86Ni0Y14 CR meltspin; 2038 Al86Ni0Y14 CR meltspin
+mb-glass-4698,YAl18Ni,glass,2,1,yes,no,2008 Al90Ni5Y5 AM meltspin; 2012 Al90Ni5Y5 AC meltspin; 2031 Al90Ni5Y5 AM meltspin
+mb-glass-4701,YAl7Ni2,glass,1,1,yes,yes,1991 Al70Ni20Y10 AM meltspin; 2035 Al70Ni20Y10 CR meltspin
+mb-glass-4972,Zr17AlNi2,glass,1,1,yes,yes,2141 Al5Ni10Zr85 CR meltspin; 2181 Al5Ni10Zr85 AM meltspin
+mb-glass-4977,Zr17Si3,glass,13,1,no,no,2259 Al0Si15Zr85 AM meltspin; 4605 C0Si15Zr85 CR meltspin; 5068 Cr0Si15Zr85 AM meltspin; 5793 Fe0Si15Zr85 AM meltspin; 5939 Hf0Si15Zr85 AM meltspin; 6241 Mo0Si15Zr85 AM meltspin; 6369 Nb0Si15Zr85 AM meltspin; 6391 Nb0Si15Zr85 AM meltspin; 6643 Ru0Si15Zr85 AM meltspin; 6647 Si15Sn0Zr85 AM meltspin; 6654 Si15Ta0Zr85 AM meltspin; 6682 Si15Ti0Zr85 AM meltspin; 6773 Si15V0Zr85 AM meltspin; 6778 Si15W0Zr85 AM meltspin
+mb-glass-5038,Zr2AlNi17,glass,1,2,yes,yes,2138 Al5Ni85Zr10 AC meltspin; 2252 Al5Ni85Zr10 AM meltspin; 2254 Al5Ni85Zr10 CR meltspin
+mb-glass-5061,Zr2Fe23,glass,2,2,yes,yes,3886 B0Fe92Zr8 CR meltspin; 3890 B0Fe92Zr8 AM meltspin; 3966 B0Fe92Zr8 CR meltspin; 3975 B0Fe92Zr8 AM meltspin
+mb-glass-5432,Zr67Cu33,glass,1,1,no,no,1043 Al0Cu33Zr67 AM meltspin; 5657 Cu33Ti0Zr67 CR meltspin
+mb-glass-5551,Zr83Si17,glass,3,1,no,no,2260 Al0Si17Zr83 AM meltspin; 4606 C0Si17Zr83 CR meltspin; 6370 Nb0Si17Zr83 AM meltspin; 6648 Si17Sn0Zr83 AM meltspin
+mb-glass-5557,Zr87Si13,glass,4,1,no,no,2258 Al0Si13Zr87 AM meltspin; 4604 C0Si13Zr87 CR meltspin; 6368 Nb0Si13Zr87 AM meltspin; 6646 Si13Sn0Zr87 AM meltspin; 6711 Si13Ti0Zr87 AM meltspin
+mb-glass-5563,Zr8Co41B,glass,1,1,yes,yes,2870 B2Co82Zr16 AM meltspin; 2880 B2Co82Zr16 CR meltspin
+mb-glass-5619,ZrAl3Ni,glass,1,2,yes,yes,2063 Al60Ni20Zr20 CR meltspin; 2135 Al60Ni20Zr20 AM meltspin; 2164 Al60Ni20Zr20 CR meltspin
+mb-glass-5621,ZrAl44Ni5,glass,1,1,yes,no,2061 Al88Ni10Zr2 AC meltspin; 2246 Al88Ni10Zr2 AM meltspin
+mb-glass-5670,ZrNi9,glass,1,1,yes,no,2250 Al0Ni90Zr10 AM meltspin; 2253 Al0Ni90Zr10 AC meltspin

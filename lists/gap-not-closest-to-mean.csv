@@ -1,0 +1,27 @@
+expt_gap_id,compound,listed_values_eV,closest_to_mean_eV,matbench_value_eV
+mb-expt-gap-0684,Cd3P2,0.5 0.52 0.53 0.54 0.55 0.56 0.58 0.59 0.59 0.6,0.56,0.5
+mb-expt-gap-2000,KBiSe2,0.61 0.67 0.7,0.67,0.61
+mb-expt-gap-1462,Ga2S3,2.8 2.84 2.85,2.84,2.8
+mb-expt-gap-1851,InCuS2,1.5 1.52 1.54 1.54 1.55 1.57,1.54,1.5
+mb-expt-gap-2459,LiInS2,3.56 3.57 3.59,3.57,3.56
+mb-expt-gap-3583,Sn0.06Pb0.94Se1,0.14 0.17 0.19 0.22 0.22,0.19,0.14
+mb-expt-gap-3590,Sn0.15Pb0.85Se1,0.13 0.14 0.22,0.14,0.13
+mb-expt-gap-2416,LiBiS2,0.11 0.18 0.19,0.18,0.11
+mb-expt-gap-3475,SiSe2,1.72 1.73 1.74,1.73,1.72
+mb-expt-gap-0991,CsBiS2,1.39 1.4 1.46,1.4,1.39
+mb-expt-gap-2819,NaBiS2,0.38 0.4 0.42 0.44,0.4 or 0.42,0.38
+mb-expt-gap-4515,ZnSb,1.05 1.09 1.11,1.09,1.05
+mb-expt-gap-1678,HgTe,0.15 0.18 0.19,0.18,0.15
+mb-expt-gap-1584,GeO2,5.54 5.56 5.63,5.56,5.54
+mb-expt-gap-3357,SbSBr,2.17 2.21 2.22,2.21,2.17
+mb-expt-gap-4064,TlInTe2,0.62 0.68 0.7,0.68,0.62
+mb-expt-gap-3336,Sb2Os,0.2 0.21 0.3,0.21,0.2
+mb-expt-gap-3582,Sn0.05Pb0.95Se1,0.12 0.19 0.22,0.19,0.12
+mb-expt-gap-2820,NaBiSe2,0.28 0.32 0.35,0.32,0.28
+mb-expt-gap-3634,SnTe,0.3 0.33 0.36,0.33,0.3
+mb-expt-gap-1493,GaP,2.74 2.75 2.77 2.78,2.75 or 2.77,2.74
+mb-expt-gap-1999,KBiS2,0.86 0.9 0.92,0.9,0.86
+mb-expt-gap-0512,BiSI,1.56 1.58 1.64,1.58,1.56
+mb-expt-gap-1098,Cu2O,2.58 2.59 2.67,2.59,2.58
+mb-expt-gap-3320,ReSi2,0.12 0.13 0.2,0.13,0.12
+mb-expt-gap-0515,BiSeI,1.28 1.3 1.32,1.3,1.28

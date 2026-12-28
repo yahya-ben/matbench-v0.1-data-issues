@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this note, please cite it as below."
+title: "Issues in three Matbench v0.1 datasets"
+authors:
+  - family-names: "Benmahane"
+    given-names: "Yahya"
+abstract: "Three Matbench v0.1 datasets (matbench_glass, matbench_expt_gap and matbench_expt_is_metal) do not fully match their descriptions. This note documents the differences, flags 20 band gaps for review and describes an unexplained anomaly in Automatminer's stored predictions, with lists of the affected compounds and a check script. Mainly done by two AI models, Codex and Claude, coordinated by a human. Not peer reviewed."
+version: "1.0"
+repository-code: "https://github.com/yahya-ben/matbench-v0.1-data-issues"
